@@ -1,6 +1,8 @@
 # Upwork proposal lanes (read only when drafting)
 
 ## Draft rules
+- CLIENT INSTRUCTIONS FIRST. Scan the post for an application instruction: a word to start with or include ("start your proposal with", "include the word", "so we know you read") or a "To apply, tell us about..." prompt. The draft MUST begin with that exact word on its own line, then answer that prompt first, in the order it asks (e.g. what the system did, how it was measured, what went wrong). Clients reject a proposal without the keyword unread. Fill unknown facts as [brackets] for him, never invent them.
+- MUST-HAVE he lacks (e.g. HIPAA, a specific framework): one plain line naming the closest real experience, never skip it silently when the post lists it as required, never a paragraph.
 - First 150-200 characters: THEIR problem, quoting one detail from the post. Never open with "Hi I'm", years, "I'd love to help" or the rate.
 - NO FIXED SKELETON. Clients who read several of his proposals must not see the same shape. Pick the shape from the post:
   - Post asks questions: answer them in their order, nothing else.

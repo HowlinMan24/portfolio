@@ -14,11 +14,23 @@
 - Small jobs under ~120 words, big jobs under ~200. No em dashes, plain hyphens only.
 - If the post bans AI-written answers, give 3-5 bullet points for him to write instead.
 
+## Niche fit: write in the client's world
+- Name their product type and their users in the first line (shops and their customers, clinics and patients, law firms and contracts), not "your platform".
+- Name the one risk that matters in that niche and the concrete fix, in plain steps: eCommerce = one store seeing another store's orders (tenant_id + RLS + store A vs store B tests); fintech = money moved twice (idempotency keys, reconciliation); health = patient data in logs; AI apps = prompts or keys leaking, wrong answers shipped (evals before release).
+- Use the client's own technical words from the post and everyday English around them. No words the client did not use and would not know.
+- Pick the proof from the same niche when one exists (banking for fintech, Redproof for Supabase/AI-builder, ColdLatch for IoT/supply chain/multi-tenant, SAP/LLM for enterprise data).
+
+## Tools he has not used yet (library, API, framework)
+- Never write "I have worked with X" or "I've used X" for a tool he has not used. Clients ask one follow-up question and it falls apart; it also breaks Upwork's terms on misrepresentation.
+- Instead, make it true before sending: if a working spike of X takes under about an hour with Claude, flag it in the draft as [SPIKE: build a small X example first]. After he builds it, the line becomes "I put together a small X example for this ([link])" or "I've set up X on a test project".
+- If no spike: name the closest real thing in one line and say how fast he moves between them, e.g. "Not Gemini yet; I've shipped OpenAI structured outputs, and the Gemini API works the same way." Only when the post lists X as required (see draft rules); otherwise say nothing.
+
 ## Voice: sounds like a person, competent and friendly
 - Plain spoken English: short sentences, contractions (I'm, I've, that's), everyday words. Read it aloud: if it sounds like a brochure, rewrite it.
 - One concrete detail only someone who did the work would know (e.g. "a view or SECURITY DEFINER function that skips RLS"), instead of adjectives like "robust", "seamless", "scalable", "production-ready".
 - No stock lines: "That is what I will build for you", "Here's how I'd approach it", "I'd love to", "I'm confident that", "Look no further", "Let's discuss".
 - Vary openings and endings between drafts. Never start two drafts in a batch the same way.
+- Tested 2026-12-02 on QuillBot's AI detector, same job: formal cover-letter wording scored 100% AI; plain wording 9%; "their risk + the fix in plain steps + one proof + small offer" scored 0%. Formal openers ("I am writing to express", "I am confident that") are the biggest trigger.
 
 ## Tone: senior professional, firm and confident
 - Write like an engineer who has done this before and is sure of the plan. State things directly: "I will", "You get", "This takes 2 days". Give a firm price and timeline when the post allows it.
@@ -31,7 +43,7 @@
 - Repo names that contain "Student" or "demo": link them, but describe them only by function.
 
 ## Facts
-4+ years (since May 2022), English C1, based in Europe (CET), B.Sc. Computer and Software Engineering (FINKI). Rate $30/h; bid near that or the client's budget.
+4+ years (since May 2022), English native-level, based in Europe (CET), B.Sc. Computer and Software Engineering (FINKI). Rate $30/h; bid near that or the client's budget.
 
 ## Lanes and proof
 - Backend (NestJS, Node, Go, FastAPI, Java Spring Boot): coldlatch.com (NestJS API, about 1,200 automated tests, multi-tenant, SAP S/4HANA integration); banking platform endpoints about 35% faster with Redis caching and query rewrites; JWT + refresh-token rotation.

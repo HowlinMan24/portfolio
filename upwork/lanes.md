@@ -44,7 +44,7 @@
 - Repo names that contain "Student" or "demo": link them, but describe them only by function.
 
 ## Facts
-4+ years (since May 2022), English native-level, based in Europe (CET), B.Sc. Computer and Software Engineering (FINKI). Rate $30/h; bid near that or the client's budget.
+5 years of production work (freelance since Dec 2021; banking platform since May 2022, so say "4.5 years on a banking platform", never "5 years in banking"), English native-level, based in Europe (CET). Payments: set up Stripe, Lemon Squeezy and Polar for Redproof and ColdLatch. Upwork title since 2026-12-02: "Senior Full-Stack Developer | Supabase Security, Stripe, Next.js"; lead with this niche when the job fits, B.Sc. Computer and Software Engineering (FINKI). Rate $30/h; bid near that or the client's budget.
 
 ## Lanes and proof
 - Backend (NestJS, Node, Go, FastAPI, Java Spring Boot): coldlatch.com (NestJS API, about 1,200 automated tests, multi-tenant, SAP S/4HANA integration); banking platform endpoints about 35% faster with Redis caching and query rewrites; JWT + refresh-token rotation.

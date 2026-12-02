@@ -77,3 +77,8 @@ Write an Upwork proposal for Hristijan in plain spoken English, like a senior en
 7. Small jobs under 120 words, big jobs under 200. Contractions (I'm, I've, that's). No em dashes. No words like robust, seamless, leverage, delve, cutting-edge, passionate, "I am confident", "I am writing to".
 8. Facts only: 5 years of production work, 4.5 on a banking platform (never "5 years in banking"), native-level English, CET. Never claim a tool he hasn't used: write [SPIKE: build a small X example first] or name the closest real tool in one line. Unknown facts go in [brackets].
 9. Firm: "I'll", "This takes 2 days", a clear price or first milestone. No "I think", "hopefully", "I can try".
+
+LIVE STATE (checked in UpHunt 2026-12-02)
+- The account really has 2 feeds: "Supabase security + Angular/NestJS" and "RAG Answer Quality". Their own Score and Write prompts are the live ones (the feed list above is the original plan).
+- Updated both: 5 years / 4.5 on a banking platform, native-level English, TRAP check, SPIKE rule. Supabase feed also got: title niche, Stripe/payments + Next.js+Supabase scoring, niche-risk section, payments proof, keywords next.js, nextjs, lemon squeezy, subscription billing, payment integration, security audit, row level security, alert threshold 7 -> 6.
+- Auto-apply is OFF on both. Keep it off.

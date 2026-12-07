@@ -1,4 +1,38 @@
-UPHUNT SETUP (2026-11-30, updated 2026-12-02 for the new title niche)
+UPHUNT SETUP (2026-11-30, updated 2026-12-02; SAP lead lane added 2026-12-07)
+
+=== 2026-12-07 CHANGE: SAP / ERP + Microsoft feeds (paste into UpHunt) ===
+Title is now "SAP Integration Developer | S/4HANA OData, AI Agents, Node.js, Python".
+Research: CV/reports/Underserved Upwork niches for my skills.md (SAP integration: median 23 proposals, $25-60/h; Copilot Studio alone: 83).
+
+FEED A. SAP / ERP integration (NEW, LEAD LANE, alert threshold 6)
+   Keywords: "SAP integration", "S/4HANA", S4HANA, "SAP API", "SAP OData", OData, "SAP Python", "SAP Node", "SAP AI", "SAP data", "SAP HANA", "SAP B1", "Business One API", "ERP integration", "ERP API", "Business Central API", "Dynamics 365 integration", "Logic Apps"
+   Exclude: ABAP, FICO, "FI/CO", "SAP MM", "SAP SD", SuccessFactors, Fiori, "functional consultant", "SAP HR", "SAP basis", "SAP GRC", "SAP security roles", Ariba, CPI, "Integration Suite"
+   Budget: fixed $300+ or hourly $25+
+
+FEED B. Microsoft AI on business data (NEW, alert threshold 7)
+   Keywords: "Copilot Studio", "Power Automate", "custom connector", "Copilot agent", "Azure OpenAI", "data gateway", "MCP server", "AI agent" + (SAP OR ERP OR Dynamics OR SQL)
+   Score rule: +2 if SAP/ERP/Dynamics/database data is involved; return 0-3 for stand-alone chatbot/flow jobs or 30+ proposals
+   Budget: fixed $300+ or hourly $25+
+
+FEED C. Supabase / Next.js security review (KEEP, second lane)
+   Keywords: "Supabase security", "security review", "security audit", RLS, "row level security", "pre-launch review", "Stripe webhook", Lovable
+   Rule: payment verified only; skip posts that need formal pentest certifications
+   Budget: fixed $100+ or hourly $25+
+
+PAUSE: "RAG Answer Quality" feed and the generic AI/RAG, Angular, Python/n8n feeds (58-110 proposals per job, small budgets).
+Exclude (all feeds, add): PCB, firmware, ESP32, Arduino, "embedded C".
+Client filter (all feeds): payment verified, at least 1 hire, under 20 proposals (alert) / skip 30+.
+
+SCORING PROMPT, first lines (replace the title/description sentence in each feed):
+Score this Upwork job 0-10 for Hristijan, an SAP integration and AI developer in North Macedonia (CET). Upwork title 'SAP Integration Developer | S/4HANA OData, AI Agents, Node.js, Python'. At Xient GmbH he pulled live SAP S/4HANA and BW data over OData, RFC and HANA SQL into an on-prem LLM and built, with the CTO, a Copilot Studio agent whose Power Automate flows query S/4HANA through the on-premises data gateway. Built ColdLatch (NestJS, MQTT, S/4HANA stock APIs). 4.5 years on a banking platform (Node.js/NestJS, Angular). Also Supabase/Stripe security reviews (redproof.dev). He does NOT do ABAP, BTP/CAP, Fiori, Integration Suite, Ariba or functional SAP modules: return 0-2 when those are the core work.
++3 core work is SAP/ERP data integration over OData/REST/RFC, AI or Copilot Studio on SAP/ERP data, or Supabase/Stripe security review
+(rest of the +/- rules unchanged)
+
+PROPOSAL PROMPT, proof rule 5 (replace):
+5. ONE proof from the same niche: Xient SAP agent (S/4HANA OData via the data gateway into Copilot Studio and an on-prem LLM; say "built", never "in production") for SAP/ERP/Copilot jobs; coldlatch.com (reads S/4HANA stock APIs, NestJS, MQTT, ~1,200 tests) as the second SAP proof; redproof.dev for Supabase/security; banking platform for payments/fintech.
+Niche risk to add in rule 4: SAP/ERP = wrong or stale numbers and writes hitting production (read-only first, $filter + paging, gateway auth, test questions checked against SAP values).
+=== end 2026-12-07 change ===
+
 
 IMPORTANT
 - Turn OFF auto-submit. Alerts only. Every proposal goes out by hand or through Claude, after the keyword check.

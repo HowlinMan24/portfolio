@@ -17,9 +17,9 @@
 
 ## Niche fit: write in the client's world
 - Name their product type and their users in the first line (shops and their customers, clinics and patients, law firms and contracts), not "your platform".
-- Name the one risk that matters in that niche and the concrete fix, in plain steps: eCommerce = one store seeing another store's orders (tenant_id + RLS + store A vs store B tests); fintech = money moved twice (idempotency keys, reconciliation); health = patient data in logs; AI apps = prompts or keys leaking, wrong answers shipped (evals before release).
+- Name the one risk that matters in that niche and the concrete fix, in plain steps: SAP/ERP = wrong or stale numbers and writes hitting production (read-only first, $filter + paging, gateway auth, test questions with expected answers checked against SAP GUI/Fiori values); eCommerce = one store seeing another store's orders (tenant_id + RLS + store A vs store B tests); fintech = money moved twice (idempotency keys, reconciliation); health = patient data in logs; AI apps = prompts or keys leaking, wrong answers shipped (evals before release).
 - Use the client's own technical words from the post and everyday English around them. No words the client did not use and would not know.
-- Pick the proof from the same niche when one exists (banking for fintech, Redproof for Supabase/AI-builder, ColdLatch for IoT/supply chain/multi-tenant, SAP/LLM for enterprise data).
+- Pick the proof from the same niche when one exists (Xient SAP agent for SAP/ERP/Copilot, banking for fintech, Redproof for Supabase/AI-builder, ColdLatch for IoT/supply chain/multi-tenant, SAP/LLM for enterprise data).
 
 ## Tools he has not used yet (library, API, framework)
 - Never write "I have worked with X" or "I've used X" for a tool he has not used. Clients ask one follow-up question and it falls apart; it also breaks Upwork's terms on misrepresentation.
@@ -44,20 +44,22 @@
 - Repo names that contain "Student" or "demo": link them, but describe them only by function.
 
 ## Facts
-5 years of production work (freelance since Dec 2021; banking platform since May 2022, so say "4.5 years on a banking platform", never "5 years in banking"), English native-level, based in Europe (CET). Payments: set up Stripe, Lemon Squeezy and Polar for Redproof and ColdLatch. Upwork title since 2026-12-02: "Senior Full-Stack Developer | Supabase Security, Stripe, Next.js"; lead with this niche when the job fits, B.Sc. Computer and Software Engineering (FINKI). Rate $30/h; bid near that or the client's budget.
+5 years of production work (freelance since Dec 2021; banking platform since May 2022, so say "4.5 years on a banking platform", never "5 years in banking"), English native-level, based in Europe (CET). Payments: set up Stripe, Lemon Squeezy and Polar for Redproof and ColdLatch. Upwork title since 2026-12-07: "SAP Integration Developer | S/4HANA OData, AI Agents, Node.js, Python" (was "Senior Full-Stack Developer | Supabase Security, Stripe, Next.js" 12-02 to 12-07). Lead lane: SAP/ERP integration and AI on SAP data; second lane: Supabase/Stripe security reviews; Microsoft (Copilot Studio, Power Automate) only when SAP/ERP data is involved. Research: CV/reports/Underserved Upwork niches for my skills.md. B.Sc. Computer and Software Engineering (FINKI). Rate $30/h; bid near that or the client's budget.
 
 ## Lanes and proof
+- LEAD LANE - SAP S/4HANA / ERP integration (developer side: OData, REST, RFC, HANA SQL, from Node.js or Python): Xient GmbH 2024-2026 (employer): live S/4HANA and BW data over OData, RFC and HANA SQL into an on-prem LLM; mapped 319 OData services; with the CTO, a Copilot Studio agent whose Power Automate flows build an OData $filter and query S/4HANA through the on-premises data gateway, GET only (contracts, production orders, BOM, GL balances, dunning risk). Say "built", never "in production" (not confirmed). No public link: describe the flow pattern with generic names, no client data. Second proof: coldlatch.com reads S/4HANA API_MATERIAL_STOCK_SRV / API_MATERIAL_DOCUMENT_SRV, tested against SAP's API sandbox. Do NOT claim ABAP, BTP/CAP, Fiori, Integration Suite/CPI, Ariba, functional modules (FICO, MM, SD, HR) or SuccessFactors; skip jobs where those are the core work.
+- AI on SAP / ERP data (Copilot Studio, MCP, local LLM): same Xient proof; redproof-mcp for MCP. Pitch Copilot Studio / Power Automate / MCP / RAG only when business-system data (SAP, ERP, Dynamics, databases) is involved; stand-alone they are crowded (58-110 proposals per job).
 - Backend (NestJS, Node, Go, FastAPI, Java Spring Boot): coldlatch.com (NestJS API, about 1,200 automated tests, multi-tenant, SAP S/4HANA integration); banking platform endpoints about 35% faster with Redis caching and query rewrites; JWT + refresh-token rotation.
 - Frontend (Angular first, React only for small tasks): dawnlearn.com (Angular SSR); split a monolithic Angular app into a reusable component library.
-- Angular upgrades: ng-upgrade-planner (tool that plans Angular version upgrades, github.com/HowlinMan24) plus 4+ years on a large Angular banking app. Plan: dependency audit, step through versions with ng update, fix breaking changes, test.
+- Angular upgrades: ng-upgrade-planner (tool that plans Angular version upgrades, github.com/HowlinMan24) plus 4+ years on a large Angular banking app. Never say he performed the major-version upgrades there (a colleague did); low priority lane.
 - Full-stack: redproof.dev (Angular SSR + NestJS, live) or coldlatch.com.
 - Supabase and AI-builder apps (Lovable, Base44, Bolt, Replit, v0, Cursor) - fixes and security: redproof.dev (security checker for AI-built apps: RLS, SECURITY DEFINER, Edge Function auth, leaked keys, webhooks).
 - MCP servers: github.com/HowlinMan24/redproof-mcp (published MCP server, runs inside Lovable and Claude); contributed to Desktop Commander MCP; mcp-desk-learn (Node and Go).
 - AI / LLM / RAG: github.com/HowlinMan24/rag-anything-eval; multi-format RAG with a tool-calling agent; cross-encoder reranker written from scratch; SAP connected to a local LLM (Ollama).
 - LLM apps with model fallback, and Java Spring Boot proof: github.com/HowlinMan24/Student-Grading-App-with-LLMs, describe as "LLM grading platform: Angular, Spring Boot, MySQL, OpenRouter model fallback, Kubernetes". Fine-tuning: llm-finetuning-demo, describe as "fine-tuning pipeline" (do not claim fine-tuned models in production).
 - Fintech APIs (KYC, auth, payments, audit): github.com/HowlinMan24/kyc-service (TypeScript, Express, Sequelize, JWT, Zod, risk scoring, audit trail, OpenAPI); 4+ years on a banking platform; 2FA.
-- Document AI / PDF extraction: github.com/HowlinMan24/multiformat-rag-pipeline; document AI (Hypatos) integrated with SAP at work.
-- Copilot Studio / Teams / Power Automate: built Copilot Studio agents with Power Automate flows on top of SAP at work (no public link; describe it).
+- Document AI / PDF extraction: github.com/HowlinMan24/multiformat-rag-pipeline; do not claim the Hypatos integration (not provable). Crowded lane, low priority.
+- Copilot Studio / Power Automate: see the lead lane (agent over S/4HANA OData at Xient). Do not claim Microsoft Graph, Teams tab code, Power Apps depth or AI Builder.
 - DevOps: github.com/HowlinMan24/terraform-cicd-pipeline (plan on every PR, OIDC, approval before prod); ColdLatch and Redproof on AWS with Terraform and Docker.
 - AWS serverless: github.com/HowlinMan24/serverless-observability-stack (API Gateway, Lambda, DynamoDB, CloudWatch alarms, SNS, Terraform); aws-vpc-foundation.
 - Data engineering: github.com/HowlinMan24/sap-llm-connector; Python extraction from SAP S/4HANA and BW.
@@ -66,7 +68,7 @@
 
 ## Upwork portfolio highlights (suggest up to 3 per job, by title)
 - Redproof: Supabase, Lovable/AI-builder apps, security, AI integration, NestJS + Angular.
-- ColdLatch: NestJS backend, IoT/MQTT, SAP, Terraform/AWS, multi-tenant SaaS.
+- ColdLatch: SAP S/4HANA integration, NestJS backend, IoT/MQTT, Terraform/AWS, multi-tenant SaaS (first pick for SAP jobs until the Xient case study is added).
 - Dawn: Angular front end, Go, PostgreSQL, Docker, AWS.
 - RxRadar: Node/NestJS + Angular full stack, MySQL, Docker.
 - Portfolio website: React/Next.js, Tailwind, Vercel (small front-end jobs only).

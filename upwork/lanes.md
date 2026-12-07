@@ -67,8 +67,9 @@
 - ML: rag-anything-eval; scikit-learn and Pandas; not deep-learning research.
 
 ## Upwork portfolio highlights (suggest up to 3 per job, by title)
+- AI Agent on SAP S/4HANA: Copilot Studio + OData via Data Gateway: FIRST pick for SAP/ERP, Copilot Studio, Power Automate and AI-on-business-data jobs.
 - Redproof: Supabase, Lovable/AI-builder apps, security, AI integration, NestJS + Angular.
-- ColdLatch: SAP S/4HANA integration, NestJS backend, IoT/MQTT, Terraform/AWS, multi-tenant SaaS (first pick for SAP jobs until the Xient case study is added).
+- ColdLatch: SAP S/4HANA integration, NestJS backend, IoT/MQTT, Terraform/AWS, multi-tenant SaaS (second pick for SAP jobs).
 - Dawn: Angular front end, Go, PostgreSQL, Docker, AWS.
 - RxRadar: Node/NestJS + Angular full stack, MySQL, Docker.
 - Portfolio website: React/Next.js, Tailwind, Vercel (small front-end jobs only).
